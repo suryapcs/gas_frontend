@@ -20,7 +20,7 @@ import 'screens/admin/analytics_screen.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(
-    ChangeNotifierProvider(create: (_) => AppState(), child: const GasBookApp()),
+    ChangeNotifierProvider(create: (_) => AppState(), child: const GasFlowApp()),
   );
 }
 
@@ -39,13 +39,13 @@ class AppState extends ChangeNotifier {
   }
 }
 
-class GasBookApp extends StatelessWidget {
-  const GasBookApp({super.key});
+class GasFlowApp extends StatelessWidget {
+  const GasFlowApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'GasBook',
+      title: 'GasFlow',
       debugShowCheckedModeBanner: false,
       theme: _buildTheme(),
       initialRoute: '/splash',

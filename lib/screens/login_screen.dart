@@ -59,6 +59,7 @@ class _LoginScreenState extends State<LoginScreen> with SingleTickerProviderStat
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: const Color(0xFF1A1A2E),
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
@@ -92,10 +93,11 @@ class _LoginScreenState extends State<LoginScreen> with SingleTickerProviderStat
                   Text('Welcome Back!', style: GoogleFonts.poppins(
                     fontSize: 28, fontWeight: FontWeight.w700, color: Colors.white,
                   )),
-                  const SizedBox(height: 8),
-                  Text('Sign in to continue booking gas', style: GoogleFonts.poppins(
-                    fontSize: 14, color: Colors.white60,
-                  )),
+                  const SizedBox(height: 4),
+                  RichText(text: TextSpan(children: [
+                    TextSpan(text: 'Sign in to ', style: GoogleFonts.poppins(fontSize: 14, color: Colors.white60)),
+                    TextSpan(text: 'GasFlow', style: GoogleFonts.poppins(fontSize: 14, color: Color(0xFFFF6B35), fontWeight: FontWeight.w600)),
+                  ])),
                   const SizedBox(height: 40),
 
                   if (_error != null) ...[
@@ -156,27 +158,6 @@ class _LoginScreenState extends State<LoginScreen> with SingleTickerProviderStat
                       ),
                     ),
                   ),
-                  const SizedBox(height: 32),
-                  // Demo credentials
-                  Container(
-                    padding: const EdgeInsets.all(16),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(0.05),
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: Colors.white12),
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text('Demo Credentials', style: GoogleFonts.poppins(
-                          fontSize: 12, fontWeight: FontWeight.w600, color: Colors.white60,
-                        )),
-                        const SizedBox(height: 8),
-                        _credRow('Admin:', 'admin@gasbook.com / admin123'),
-                        _credRow('User:', 'ravi@gmail.com / user123'),
-                      ],
-                    ),
-                  ),
                 ],
               ),
             ),
@@ -186,12 +167,4 @@ class _LoginScreenState extends State<LoginScreen> with SingleTickerProviderStat
     );
   }
 
-  Widget _credRow(String label, String value) => Padding(
-    padding: const EdgeInsets.only(top: 4),
-    child: Row(children: [
-      Text(label, style: const TextStyle(color: Color(0xFFFF6B35), fontSize: 12, fontWeight: FontWeight.w600)),
-      const SizedBox(width: 6),
-      Text(value, style: const TextStyle(color: Colors.white70, fontSize: 12)),
-    ]),
-  );
 }

@@ -45,7 +45,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
     return Scaffold(
       appBar: AppBar(
         title: Column(children: [
-          Text('GasBook Admin', style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.w700, color: Colors.white)),
+          Text('GasFlow Admin', style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.w700, color: Colors.white)),
           Text('Control Panel', style: const TextStyle(fontSize: 11, color: Colors.white60)),
         ]),
         actions: [

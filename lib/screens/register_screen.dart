@@ -65,15 +65,21 @@ class _RegisterScreenState extends State<RegisterScreen> {
             children: [
               // Header
               Padding(
-                padding: const EdgeInsets.all(16),
+                padding: const EdgeInsets.fromLTRB(8, 16, 16, 8),
                 child: Row(children: [
                   IconButton(
                     icon: const Icon(Icons.arrow_back_ios_rounded, color: Colors.white),
                     onPressed: () => Navigator.pop(context),
                   ),
-                  Text('Create Account', style: GoogleFonts.poppins(
-                    fontSize: 20, fontWeight: FontWeight.w600, color: Colors.white,
-                  )),
+                  Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text('Create Account', style: GoogleFonts.poppins(
+                      fontSize: 20, fontWeight: FontWeight.w600, color: Colors.white,
+                    )),
+                    RichText(text: TextSpan(children: [
+                      TextSpan(text: 'Join ', style: GoogleFonts.poppins(fontSize: 12, color: Colors.white60)),
+                      TextSpan(text: 'GasFlow', style: GoogleFonts.poppins(fontSize: 12, color: Color(0xFFFF6B35), fontWeight: FontWeight.w600)),
+                    ])),
+                  ]),
                 ]),
               ),
               Expanded(

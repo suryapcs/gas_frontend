@@ -48,7 +48,7 @@ class _UserDashboardState extends State<UserDashboard> {
     return Scaffold(
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.center, children: [
-          Text('GasBook', style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.w700, color: Colors.white)),
+          Text('GasFlow', style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.w700, color: Colors.white)),
           Text('Hello, ${user?.name.split(' ').first ?? ''}!', style: const TextStyle(fontSize: 12, color: Colors.white60)),
         ]),
         actions: [

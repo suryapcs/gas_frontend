@@ -81,7 +81,7 @@ class _SplashScreenState extends State<SplashScreen>
                     child: const Icon(Icons.local_fire_department_rounded, size: 56, color: Colors.white),
                   ),
                   const SizedBox(height: 24),
-                  Text('GasBook', style: GoogleFonts.poppins(
+                  Text('GasFlow', style: GoogleFonts.poppins(
                     fontSize: 36, fontWeight: FontWeight.w700, color: Colors.white,
                     letterSpacing: 1,
                   )),
